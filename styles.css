@@ -1,0 +1,138 @@
+.bpm-modal {
+	max-width: 920px;
+}
+
+.bpm-controls {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+	gap: 8px;
+	margin-bottom: 10px;
+}
+
+.bpm-field {
+	display: flex;
+	flex-direction: column;
+	gap: 4px;
+}
+
+.bpm-field label {
+	font-size: var(--font-ui-smaller);
+	color: var(--text-muted);
+}
+
+.bpm-agg-bar {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 6px;
+	margin-bottom: 10px;
+}
+
+.bpm-label {
+	font-size: var(--font-ui-smaller);
+	color: var(--text-muted);
+	margin-right: 4px;
+}
+
+.bpm-pill {
+	padding: 3px 10px;
+	border-radius: var(--radius-s);
+	font-size: var(--font-ui-smaller);
+}
+
+.bpm-pill.is-active {
+	background: var(--interactive-accent);
+	color: var(--text-on-accent);
+}
+
+.bpm-actions {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px;
+	margin-bottom: 12px;
+}
+
+.bpm-summary-bar {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 12px;
+	padding: 8px 10px;
+	margin-bottom: 10px;
+	border-radius: var(--radius-s);
+	background: var(--background-secondary);
+	font-size: var(--font-ui-small);
+}
+
+.bpm-stat {
+	color: var(--text-normal);
+}
+
+.bpm-stat-accent {
+	color: var(--text-accent);
+}
+
+.bpm-table-wrap {
+	max-height: 360px;
+	overflow: auto;
+	border: 1px solid var(--background-modifier-border);
+	border-radius: var(--radius-s);
+}
+
+.bpm-table {
+	width: 100%;
+	border-collapse: collapse;
+	font-size: var(--font-ui-small);
+}
+
+.bpm-table th,
+.bpm-table td {
+	padding: 6px 10px;
+	text-align: left;
+	border-bottom: 1px solid var(--background-modifier-border);
+}
+
+.bpm-table th {
+	background: var(--background-secondary);
+	font-weight: var(--font-semibold);
+}
+
+.bpm-num {
+	text-align: right;
+	font-variant-numeric: tabular-nums;
+}
+
+.bpm-row-label {
+	font-weight: var(--font-medium);
+}
+
+.bpm-total-cell {
+	font-weight: var(--font-semibold);
+	background: var(--background-secondary-alt);
+}
+
+.bpm-heat-low {
+	background: var(--background-primary-alt);
+}
+
+.bpm-heat-mid {
+	background: var(--background-secondary);
+}
+
+.bpm-heat-high {
+	background: var(--background-modifier-hover);
+}
+
+.bpm-heat-peak {
+	background: var(--background-modifier-active-hover);
+	font-weight: var(--font-semibold);
+}
+
+.bpm-empty {
+	padding: 16px;
+	text-align: center;
+	color: var(--text-muted);
+}
+
+.bpm-embed {
+	margin: 8px 0;
+}
