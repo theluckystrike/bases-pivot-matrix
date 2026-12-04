@@ -1,11 +1,11 @@
 {
-	"id": "bases-pivot-matrix",
-	"name": "Bases Pivot Matrix",
-	"version": "1.0.0",
-	"minAppVersion": "1.13.4",
-	"description": "Pivot tables, cross-tab groupings, and numeric aggregations including sum, avg, count, min, and max for Bases views and note frontmatter.",
-	"author": "Michael Lip",
-	"authorUrl": "https://github.com/theluckystrike",
-	"fundingUrl": "https://github.com/sponsors/theluckystrike",
-	"isDesktopOnly": false
+  "id": "bases-pivot-matrix",
+  "name": "Bases Pivot Matrix",
+  "version": "1.0.1",
+  "minAppVersion": "1.13.4",
+  "description": "Pivot tables, cross-tab groupings, and numeric aggregations including sum, avg, count, min, and max for Bases views and note frontmatter.",
+  "author": "Michael Lip",
+  "authorUrl": "https://github.com/theluckystrike",
+  "fundingUrl": "https://github.com/sponsors/theluckystrike/sponsorships?tier_id=690565",
+  "isDesktopOnly": false
 }
